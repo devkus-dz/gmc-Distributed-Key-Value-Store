@@ -1,0 +1,22 @@
+{
+  "name": "distributed-key-value-store",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devkus-dz/gmc-Distributed-Key-Value-Store.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/devkus-dz/gmc-Distributed-Key-Value-Store/issues"
+  },
+  "homepage": "https://github.com/devkus-dz/gmc-Distributed-Key-Value-Store#readme"
+}
