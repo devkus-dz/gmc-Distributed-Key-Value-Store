@@ -65,10 +65,10 @@ npm start
 ## 📊 Simulation Results
 When you run the script, the system will demonstrate:
 
-- 1. Data Distribution: Assigning Alice, Bob, and others to different nodes based on their hashes.
+1. Data Distribution: Assigning Alice, Bob, and others to different nodes based on their hashes.
 
-- 2. Cache Hits: Retrieving data from the cache on the second request.
+2. Cache Hits: Retrieving data from the cache on the second request.
 
-- 3. Failover Logic: Automatically redirecting a request when a primary node is forced offline.
+3. Failover Logic: Automatically redirecting a request when a primary node is forced offline.
 
-- 4. Scaling: Adding new nodes to the ring dynamically.
+4. Scaling: Adding new nodes to the ring dynamically.
